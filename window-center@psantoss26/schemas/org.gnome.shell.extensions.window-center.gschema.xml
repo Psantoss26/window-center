@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.window-center"
+          path="/org/gnome/shell/extensions/window-center/">
+    <key name="center-window" type="as">
+      <default><![CDATA[['<Control><Shift>space']]]></default>
+      <summary>Center the focused window</summary>
+      <description>Shortcut that centers the focused window on its monitor, keeping its size.</description>
+    </key>
+  </schema>
+</schemalist>
